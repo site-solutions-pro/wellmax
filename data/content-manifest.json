@@ -1044,7 +1044,7 @@
       },
       "status": {
         "en": "PARTIAL",
-        "pt": "SHELL",
+        "pt": "REVIEW_REQUIRED",
         "es": "SHELL"
       },
       "sitemap": {
@@ -1061,7 +1061,7 @@
       "seo_review": "REVIEW_REQUIRED",
       "i18n_review": "REVIEW_REQUIRED",
       "priority": "HIGH",
-      "notes": "Generated shell locale(s): PT, ES. One or more substantive variants remain incomplete against metadata, structure, translation, or content-contract requirements. No non-language inbound discovery link was detected for: PT, ES."
+      "notes": "PT-BR variant converted from generated shell to a static translation of the EN profile on 2026-12-14, including label or study-dose content under docs/PREPARATION_AND_DOSE_POLICY.md; translation and dose figures require qualified human review. Generated shell locale(s): ES."
     },
     {
       "id": "ss-31",
@@ -1106,7 +1106,7 @@
       },
       "status": {
         "en": "PARTIAL",
-        "pt": "SHELL",
+        "pt": "REVIEW_REQUIRED",
         "es": "SHELL"
       },
       "sitemap": {
@@ -1123,7 +1123,7 @@
       "seo_review": "REVIEW_REQUIRED",
       "i18n_review": "REVIEW_REQUIRED",
       "priority": "HIGH",
-      "notes": "Generated shell locale(s): PT, ES. One or more substantive variants remain incomplete against metadata, structure, translation, or content-contract requirements. No non-language inbound discovery link was detected for: PT, ES."
+      "notes": "PT-BR variant converted from generated shell to a static translation of the EN profile on 2026-12-14, including label or study-dose content under docs/PREPARATION_AND_DOSE_POLICY.md; translation and dose figures require qualified human review. Generated shell locale(s): ES."
     },
     {
       "id": "tb-500",
@@ -1168,7 +1168,7 @@
       },
       "status": {
         "en": "PARTIAL",
-        "pt": "SHELL",
+        "pt": "REVIEW_REQUIRED",
         "es": "SHELL"
       },
       "sitemap": {
@@ -1185,7 +1185,7 @@
       "seo_review": "REVIEW_REQUIRED",
       "i18n_review": "REVIEW_REQUIRED",
       "priority": "HIGH",
-      "notes": "Generated shell locale(s): PT, ES. One or more substantive variants remain incomplete against metadata, structure, translation, or content-contract requirements. No non-language inbound discovery link was detected for: PT, ES."
+      "notes": "PT-BR variant converted from generated shell to a static translation of the EN profile on 2026-12-14, including label or study-dose content under docs/PREPARATION_AND_DOSE_POLICY.md; translation and dose figures require qualified human review. Generated shell locale(s): ES."
     },
     {
       "id": "tirzepatide",
@@ -1199,7 +1199,7 @@
       },
       "status": {
         "en": "PARTIAL",
-        "pt": "SHELL",
+        "pt": "REVIEW_REQUIRED",
         "es": "SHELL"
       },
       "sitemap": {
@@ -1216,7 +1216,7 @@
       "seo_review": "REVIEW_REQUIRED",
       "i18n_review": "REVIEW_REQUIRED",
       "priority": "HIGH",
-      "notes": "Generated shell locale(s): PT, ES. One or more substantive variants remain incomplete against metadata, structure, translation, or content-contract requirements. No non-language inbound discovery link was detected for: PT, ES."
+      "notes": "PT-BR variant converted from generated shell to a static translation of the EN profile on 2026-12-14, including label or study-dose content under docs/PREPARATION_AND_DOSE_POLICY.md; translation and dose figures require qualified human review. Generated shell locale(s): ES."
     },
     {
       "id": "performance",
