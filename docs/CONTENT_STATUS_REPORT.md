@@ -18,9 +18,9 @@ Generated from `data/content-manifest.json` on 2026-10-31. This is an inventory 
 |---|---:|---:|---:|---:|
 | COMPLETE | 0 | 0 | 0 | 0 |
 | PARTIAL | 52 | 26 | 22 | 100 |
-| SHELL | 4 | 24 | 34 | 62 |
+| SHELL | 4 | 20 | 34 | 58 |
 | MISSING | 0 | 0 | 0 | 0 |
-| REVIEW_REQUIRED | 0 | 6 | 0 | 6 |
+| REVIEW_REQUIRED | 0 | 10 | 0 | 10 |
 
 Family review fields: **51** families require scientific review, **56** families require SEO review, and **56** families require i18n review. No review field is agent-assigned `HUMAN_APPROVED`.
 
@@ -85,7 +85,7 @@ Family review fields: **51** families require scientific review, **56** families
 ## Translation parity
 
 - EN: **0 COMPLETE**, **52 PARTIAL**, **4 SHELL**, **0 MISSING**, **0 REVIEW_REQUIRED**.
-- PT-BR: **0 COMPLETE**, **26 PARTIAL**, **24 SHELL**, **0 MISSING**, **6 REVIEW_REQUIRED**.
+- PT-BR: **0 COMPLETE**, **26 PARTIAL**, **20 SHELL**, **0 MISSING**, **10 REVIEW_REQUIRED**.
 - ES: **0 COMPLETE**, **22 PARTIAL**, **34 SHELL**, **0 MISSING**, **0 REVIEW_REQUIRED**.
 - No family is `COMPLETE` across all three locales.
 
